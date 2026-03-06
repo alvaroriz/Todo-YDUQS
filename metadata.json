@@ -1,0 +1,5 @@
+{
+  "name": "TaskField",
+  "description": "Sistema de gerenciamento de tarefas para equipes de campo com foco em alta visibilidade e facilidade de uso.",
+  "requestFramePermissions": []
+}
